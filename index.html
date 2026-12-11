@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple maths practice platform with questions, explanations and progress tracking.">
+  <title>Maths Lab | Practice and Learn</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#top" aria-label="Maths Lab home">
+        <span class="brand-mark">∑</span>
+        <span>Maths<span class="brand-light">Lab</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#practice">Practice</a>
+        <a href="#how-it-works">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">A little practice goes a long way</p>
+        <h1>Make maths feel<br><span>more manageable.</span></h1>
+        <p class="hero-description">Choose a topic, try a few questions and learn from each answer. Take it one step at a time.</p>
+        <a class="button button-primary hero-button" href="#practice">Start practising</a>
+      </div>
+      <div class="hero-card" aria-label="A reminder to practise at your own pace">
+        <div class="hero-card-symbol">＋</div>
+        <p class="hero-card-label">Your learning space</p>
+        <p class="hero-card-title">Understand it.<br>Practise it.<br>Build confidence.</p>
+        <div class="hero-card-line"></div>
+        <p class="hero-card-note">No timer. No pressure. Just practice.</p>
+      </div>
+    </section>
+
+    <section class="practice-section container" id="practice">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Pick a starting point</p>
+          <h2>What would you like to practise?</h2>
+        </div>
+        <p class="section-intro">Choose one topic to begin. You can switch topics whenever you like.</p>
+      </div>
+
+      <div class="topic-grid" role="group" aria-label="Choose a maths topic">
+        <button class="topic-button active" type="button" data-topic="arithmetic" aria-pressed="true">
+          <span class="topic-icon">＋</span>
+          <span class="topic-name">Arithmetic</span>
+          <span class="topic-detail">Numbers and operations</span>
+        </button>
+        <button class="topic-button" type="button" data-topic="algebra" aria-pressed="false">
+          <span class="topic-icon">x²</span>
+          <span class="topic-name">Algebra</span>
+          <span class="topic-detail">Expressions and equations</span>
+        </button>
+        <button class="topic-button" type="button" data-topic="geometry" aria-pressed="false">
+          <span class="topic-icon">△</span>
+          <span class="topic-name">Geometry</span>
+          <span class="topic-detail">Shapes and measurements</span>
+        </button>
+      </div>
+
+      <div class="learning-layout">
+        <aside class="progress-panel" aria-labelledby="progress-title">
+          <div class="progress-heading">
+            <div>
+              <p class="eyebrow">Your session</p>
+              <h3 id="progress-title">Your progress</h3>
+            </div>
+            <span class="status-pill" id="session-label">Not started</span>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-number" id="answered-count">0</span>
+              <span class="stat-label">Answered</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number" id="correct-count">0</span>
+              <span class="stat-label">Correct</span>
+            </div>
+            <div class="stat-box stat-box-wide">
+              <span class="stat-number" id="accuracy-count">—</span>
+              <span class="stat-label">Accuracy</span>
+            </div>
+          </div>
+
+          <div class="progress-label-row">
+            <span>Topic progress</span>
+            <span id="progress-percent">0%</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Topic progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <p class="progress-note" id="progress-text">0 of 5 questions answered</p>
+
+          <div class="small-tip">
+            <span class="tip-icon">✦</span>
+            <div>
+              <strong>Learning tip</strong>
+              <p>Read the explanation even when your answer is correct. It helps you remember the method.</p>
+            </div>
+          </div>
+        </aside>
+
+        <section class="quiz-card" aria-label="Maths questions">
+          <div id="quiz-content" aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading how-heading">
+          <div>
+            <p class="eyebrow">Simple by design</p>
+            <h2>Learn in three small steps.</h2>
+          </div>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Choose a topic</h3>
+            <p>Start with arithmetic, algebra or geometry. Pick whichever feels right for you.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Try a question</h3>
+            <p>Select an answer and see whether you got it right. You can work at your own pace.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Learn from feedback</h3>
+            <p>Read the explanation, check your progress and try the topic again whenever you need to.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark">∑</span>
+        <span>Maths<span class="brand-light">Lab</span></span>
+      </a>
+      <p>Keep practising. Progress takes time.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
