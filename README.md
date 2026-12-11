@@ -4,6 +4,10 @@ A beginner-friendly interactive maths practice website built with HTML, CSS and 
 
 The platform lets learners practise basic questions in different maths topics, receive feedback on their answers and review their results.
 
+## Live Demo
+
+https://emaan-code.github.io/Maths-Learning-Platform/
+
 ## Features
 
 - Three practice topics: Arithmetic, Algebra and Geometry
